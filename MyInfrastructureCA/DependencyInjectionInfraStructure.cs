@@ -34,7 +34,7 @@ namespace MyInfrastructureCA
             services.AddHttpClient<ISuperHeroHttpClientService, SuperHeroHttpClientService>(options =>
             {
                 options.BaseAddress = new Uri("http://localhost:5118/api/");
-            }).AddResilienceHandler();
+            });//.AddResilienceHandler();
             //.AddResilienceHandler("CustomResiliencePipeline",
             //        resilienceBuilder =>
             //        {
