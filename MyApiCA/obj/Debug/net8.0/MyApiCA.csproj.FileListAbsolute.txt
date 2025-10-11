@@ -1,0 +1,8 @@
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.csproj.AssemblyReference.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.GeneratedMSBuildEditorConfig.editorconfig
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.AssemblyInfoInputs.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.AssemblyInfo.cs
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.csproj.CoreCompileInputs.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.MvcApplicationPartsAssemblyInfo.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyApiCA\obj\Debug\net8.0\MyApiCA.sourcelink.json

@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61D53C33-FC54-479C-8370-57B5BB657D50}|..\\MyAppcoreCA\\MyAppcoreCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myappcoreca\\primitives\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA09EB1-FB24-4278-8E0B-E77C136640D0}|..\\MyInfrastructureCA\\MyInfrastructureCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myinfrastructureca\\resilience\\resilencepipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA09EB1-FB24-4278-8E0B-E77C136640D0}|..\\MyInfrastructureCA\\MyInfrastructureCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myinfrastructureca\\dependencyinjectioninfrastructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA09EB1-FB24-4278-8E0B-E77C136640D0}|..\\MyInfrastructureCA\\MyInfrastructureCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myinfrastructureca\\resilience\\pollyresiliencepolicy .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myapica\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|solutionrelative:dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA09EB1-FB24-4278-8E0B-E77C136640D0}|..\\MyInfrastructureCA\\MyInfrastructureCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myinfrastructureca\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7042C1CE-F033-471F-9C3B-D079A60D24C4}|..\\MyApplicationCA\\MyApplicationCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myapplicationca\\queries\\getsuperherodataquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myapica\\controllers\\externalvendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|solutionrelative:controllers\\externalvendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|e:\\adesh\\project\\vs2022\\netcoreapp\\clean_architecture\\cleanarchitecture\\myapica\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2803796-0154-4647-8029-38931713D275}|MyApiCA.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyAppcoreCA\\Primitives\\ValueObject.cs",
+              "RelativeDocumentMoniker": "..\\MyAppcoreCA\\Primitives\\ValueObject.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyAppcoreCA\\Primitives\\ValueObject.cs",
+              "RelativeToolTip": "..\\MyAppcoreCA\\Primitives\\ValueObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:53:07.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResilencePipeline.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Resilience\\ResilencePipeline.cs",
+              "RelativeDocumentMoniker": "..\\MyInfrastructureCA\\Resilience\\ResilencePipeline.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Resilience\\ResilencePipeline.cs",
+              "RelativeToolTip": "..\\MyInfrastructureCA\\Resilience\\ResilencePipeline.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:28:39.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PollyResiliencePolicy .cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Resilience\\PollyResiliencePolicy .cs",
+              "RelativeDocumentMoniker": "..\\MyInfrastructureCA\\Resilience\\PollyResiliencePolicy .cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Resilience\\PollyResiliencePolicy .cs",
+              "RelativeToolTip": "..\\MyInfrastructureCA\\Resilience\\PollyResiliencePolicy .cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:21:07.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\MyInfrastructureCA\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\MyInfrastructureCA\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T05:49:45.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjectionInfraStructure.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\DependencyInjectionInfraStructure.cs",
+              "RelativeDocumentMoniker": "..\\MyInfrastructureCA\\DependencyInjectionInfraStructure.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyInfrastructureCA\\DependencyInjectionInfraStructure.cs",
+              "RelativeToolTip": "..\\MyInfrastructureCA\\DependencyInjectionInfraStructure.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:04:45.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "DependencyInjection.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\DependencyInjection.cs",
+              "RelativeToolTip": "DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:04:42.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExternalVendorController.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\Controllers\\ExternalVendorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExternalVendorController.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\Controllers\\ExternalVendorController.cs",
+              "RelativeToolTip": "Controllers\\ExternalVendorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:03:30.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApiCA\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAEBVwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:00:47.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetSuperHeroDataQuery.cs",
+              "DocumentMoniker": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApplicationCA\\Queries\\GetSuperHeroDataQuery.cs",
+              "RelativeDocumentMoniker": "..\\MyApplicationCA\\Queries\\GetSuperHeroDataQuery.cs",
+              "ToolTip": "E:\\adesh\\Project\\VS2022\\NETCoreApp\\Clean_Architecture\\CleanArchitecture\\MyApplicationCA\\Queries\\GetSuperHeroDataQuery.cs",
+              "RelativeToolTip": "..\\MyApplicationCA\\Queries\\GetSuperHeroDataQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:00:48.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

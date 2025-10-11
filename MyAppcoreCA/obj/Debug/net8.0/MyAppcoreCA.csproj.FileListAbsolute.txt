@@ -1,0 +1,13 @@
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\bin\Debug\net8.0\MyAppcoreCA.deps.json
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\bin\Debug\net8.0\MyAppcoreCA.dll
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\bin\Debug\net8.0\MyAppcoreCA.pdb
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.csproj.AssemblyReference.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.GeneratedMSBuildEditorConfig.editorconfig
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.AssemblyInfoInputs.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.AssemblyInfo.cs
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.csproj.CoreCompileInputs.cache
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.sourcelink.json
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.dll
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\refint\MyAppcoreCA.dll
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\MyAppcoreCA.pdb
+E:\adesh\Project\VS2022\NETCoreApp\Clean_Architecture\CleanArchitecture\MyAppcoreCA\obj\Debug\net8.0\ref\MyAppcoreCA.dll
